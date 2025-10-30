@@ -8,8 +8,6 @@ import (
 	CleanMyWorkspace "github.com/Mentor-Paris/CleanMyWorkspace"
 )
 
-// printWorkspace affiche la grille sous forme de lignes
-// Chaque valeur est encadrée par des pipes: |val|
 func printWorkspace(ws *[][]*string) {
 	if ws == nil || *ws == nil {
 		fmt.Println("<workspace nil>")
@@ -28,13 +26,11 @@ func printWorkspace(ws *[][]*string) {
 }
 
 func main() {
-	// Partie 1: Génération du souk (workspace)
 	workspace := CleanMyWorkspace.GenererateWorkSpace()
 
 	fmt.Println("Souk initial:")
 	printWorkspace(workspace)
 
-	// Partie 2 & 3: Nettoyage et ré-affichage
 	Clean.CleanWorkSpace(workspace)
 
 	fmt.Println("\nSouk nettoyé:")
